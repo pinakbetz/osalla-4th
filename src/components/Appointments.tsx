@@ -13,8 +13,8 @@ import { Calendar as CalendarIcon, CalendarPlus, Edit, Trash2, Clock, User, Stet
 import { Calendar } from './ui/calendar';
 import { Popover, PopoverContent, PopoverTrigger } from './ui/popover';
 import { cn } from './ui/utils';
-import { format, parseISO, isToday } from 'date-fns@3.6.0';
-import { toast } from 'sonner@2.0.3';
+import { format, parseISO, isToday } from 'date-fns';
+import { toast } from 'sonner';
 
 const API_URL = 'http://localhost/clinic/appointments.php';
 const PATIENTS_URL = 'http://localhost/clinic/patients.php';
